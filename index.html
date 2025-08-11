@@ -1,0 +1,343 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbnb</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="data:image/jpeg;base64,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" type="image/x-icon">
+</head>
+<body>
+    <div class="header">
+    <nav class="section">
+        <div  class="navbar">
+       <img src="https://th.bing.com/th/id/R.7577041328dd0429be8eefb73f8db53c?rik=FAxHrusi9VOA6g&riu=http%3a%2f%2fseeklogo.com%2fimages%2fA%2fairbnb-logo-1D03C48906-seeklogo.com.png&ehk=SDJ0tIJWCztNLekuTWGynBOAlpO6936FlUV%2frE%2fZuwA%3d&risl=&pid=ImgRaw&r=0" alt=""> 
+        <h1>airbnb</h1>
+        <div class="nav-items">
+        <i class="bi bi-house-heart "></i>
+        <p>Home</p>
+        <i class="bi bi-balloon"></i>
+        <p>Experiences</p>
+        <i class="bi bi-bell"></i>
+        <p>Services</p>
+        </div>
+        <div class="navbar-items">
+            <p>become a host</p>
+            <i class="bi bi-globe"></i>
+            <i class="bi bi-blockquote-right"></i>
+
+        </div>
+        </div>
+        </nav>
+        <div class="section-1">
+            <div class="para">
+            <b>Where</b>
+            <p>Search destinations</p>
+            </div>
+            <div class="para">
+            <b>Check In</b>
+            <p>Add dates</p>
+            </div>
+            <div class="para">
+            <b>Check Out</b>
+            <p>Add dates</p>
+            </div>
+            <div class="para">
+            <b>Who</b>
+            <p>Add guests</p>
+            </div>
+            <i class="bi bi-search"></i>
+        </div>
+</div>
+<h1>Popular flats in bengulure</h1>
+   <div class="section-2">
+    
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/2186732211/photo/modern-balcony-with-stone-wall-potted-plant-and-city-view-through-glass-railing.webp?a=1&b=1&s=612x612&w=0&k=20&c=3ivfysNeKMbcI5zdnhcM5CfW6aziolGBi71VxdhMQxE=" alt="">
+       <p>Apartment In bengulure</p>
+       <p>R.4579 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/592681584/photo/modern-luxury-black-style-apartment-with-leather-sofa.webp?a=1&b=1&s=612x612&w=0&k=20&c=DfjlqFRKl5ZKvOaqh9K19VC6EMCZQizpdHnFm4QuvJY=" alt="">
+       <p>Flat in bangulure urban</p>
+       <p>R.5998 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1311423416/photo/home-interior-background-with-green-sofa-table-and-decor-in-living-room.webp?a=1&b=1&s=612x612&w=0&k=20&c=KNz7_n0t78TxAgSni5I1Wu87oMmB8j1I0SslKeJDJYQ=" alt="">
+       <p>Room in bangulure urban</p>
+       <p>R.2544 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1990444472/photo/scandinavian-style-cozy-living-room-interior.webp?a=1&b=1&s=612x612&w=0&k=20&c=F5A3eF6myaJpITu5ABnGqNjacGWYskuxeZviU-KpxPE=" alt="">
+       <p>Flat in koramangala</p>
+       <p>R.6504 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1149521187/photo/full-furnished-living-room.webp?a=1&b=1&s=612x612&w=0&k=20&c=ETxoUDXKfR95zhokyxNiG17XneVUuTnDOMp_OsrHtHM=" alt="">
+       <p>Room in bangulure urban</p>
+       <p>R.4328 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1156284425/photo/modern-and-spacious-living-room-design-with-furniture-such-as-sofa-and-coffee-table.jpg?s=612x612&w=0&k=20&c=oWNIvr4Gmt5GEk6gwaBxa5Rpovxgy4e5JSlgALK-nsE=" alt="">
+       <p>Room in J.P.nagar</p>
+       <p>R.3408 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+    </div>  
+    <h1>Available next month in South Goa</h1>
+   <div class="section-2">
+    
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/1266155645/photo/luxurious-master-bedroom-interior.jpg?s=612x612&w=0&k=20&c=bCPLLk6rFaDLz-gJT460YwG-nbMLTEJgHkdeT7OvQD0=" alt="">
+       <p>villa in varca</p>
+       <p>R.5998 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1178809236/photo/cozy-bedroom-in-warm-colors-with-painting-a-nightstand-a-pouf-and-a-plaid.jpg?s=612x612&w=0&k=20&c=tjO84PGISq3Scwel9ikOlVyHh7_Xt1Da1_v2tuIiTpE=" alt="">
+       <p>room In Goa</p>
+       <p>R.6788 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1217234861/photo/well-furnished-living-room-render.jpg?s=612x612&w=0&k=20&c=d4BEj1aGfJkviAMdjZ2OdGMrZ7Zufjf5smQvOAE7tpU=" alt="">
+       <p>flat In goa city</p>
+       <p>R.7654 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/961334436/photo/modern-scandinavian-living-room-interior-3d-render.jpg?s=612x612&w=0&k=20&c=p0hULwVuPJsZXQ7a4Xt3igvW5BQDFG0GGj7EuTwEH4w=" alt="">
+       <p>room In north goa</p>
+       <p>R.5890 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1213695547/photo/3d-rendering-of-an-elegant-bedroom.jpg?s=612x612&w=0&k=20&c=yxOoaz2IAd9zvtlXeS-Th-AiXhaCtMIxOONfGbtGeG8=" alt="">
+       <p>flat in goa</p>
+       <p>R.6788 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/487313304/photo/luxurious-living-room.jpg?s=612x612&w=0&k=20&c=10KEkIYpaaklaSrrB_vgS_GL_4OKD6IdAzs9wfNvmMs=" alt="">
+       <p>room in volca</p>
+       <p>R.2908 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+    </div> 
+     <h1>Popular Room In kakinada</h1> 
+    <div class="section-2">
+       
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/1351673196/photo/modern-living-room-interior-3d-render.jpg?s=612x612&w=0&k=20&c=5S-nfcVc52h4qmKoynuJ44GKQd_OUa5b8uxgbR53nng=" alt="">
+       <p>room in kakinada</p>
+       <p>R.2398 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1212170511/photo/scandinavian-style-living-room-interior.jpg?s=612x612&w=0&k=20&c=3iI_6kD95u4mDx8wBx8gktvFpvA1rceZfAsC0WCO82c=" alt="">
+       <p>room in kakinada</p>
+       <p>R.1098 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/637317384/photo/grey-room-with-pattern-carpet.jpg?s=612x612&w=0&k=20&c=IpYdUb3Om-DOO6-ytvgiYLLkqCeruIIBp5AFIVym6L8=" alt="">
+       <p>room in north kakinada</p>
+       <p>R.3456 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1900739940/photo/living-room-in-trend-peach-color-color-2024-year-grey-sofa-with-peach-color-paint-wall.jpg?s=612x612&w=0&k=20&c=m75-H0Mu-2XomcIuk_04WeUMZUITd_uXVHodKzsBgME=" alt="">
+       <p>room in pune urban kakinada</p>
+       <p>R.6754 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1398692686/photo/kitchen-and-living-room-interior-in-new-farmhouse-style-luxury-home-with-open-concept-floor.jpg?s=612x612&w=0&k=20&c=f_sh1dH5wrrIwmeLctl1amBQgOdNyT8cvaG4Qt9QnQg=" alt="">
+       <p>room in north kakinada</p>
+       <p>R.3798 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1300135335/photo/luxurious-bedroom-interior-at-nigh-with-messy-bed-leather-armchairs-closet-and-garden-view.jpg?s=612x612&w=0&k=20&c=3tFjNfMis-qELQ04hUmiG3W0i-5d7jBjaOP5YtB4sIw=" alt="">
+       <p>flat in rajamandry</p>
+       <p>R.4590 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+    </div>  
+    <h1>Homes In Chittor</h1> 
+    <div class="section-2">
+       
+    <div class="card">
+        <img src="https://media.istockphoto.com/id/1289883686/photo/spacious-apartment-with-window-wall.jpg?s=612x612&w=0&k=20&c=u1avj_PrIxK_7TFf8rP6m0j3g7PyUyd-rgCzpF8SLao=" alt="">
+       <p>room in north chittur</p>
+       <p>R.7865 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1370825295/photo/modern-hotel-room-with-double-bed-night-tables-tv-set-and-cityscape-from-the-window.jpg?s=612x612&w=0&k=20&c=QMXz9HJVhU-8MtBYyeJxtqLz90j7r0SrR6FTWniPkgc=" alt="">
+       <p>room in pune chittur</p>
+       <p>R.3408 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1020464734/photo/real-photo-of-a-retro-living-room-interior-and-view-of-a-home-office-view-through-a-door.jpg?s=612x612&w=0&k=20&c=QuALDtezfVOMv6IisZC_Kd57rWJu9UwWT9XM546LXac=" alt="">
+       <p>room in chittur</p>
+       <p>R.2056 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/957053734/photo/domestic-kitchen-interior.jpg?s=612x612&w=0&k=20&c=dundn0b7jCtlqQAli-wYq--zM2NcfFAVjrt--cLYG_g=" alt="">
+       <p>room in chittur city</p>
+       <p>R.1763 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1036068800/photo/eco-cotton-linen-and-blanket-on-a-bed-in-nature-loving-family-guesthouse-for-spring-and.jpg?s=612x612&w=0&k=20&c=5gYu66MEXxYz6vnbWimFvaEX-tGZ6lZEJJHjiRElIOU=" alt="">
+       <p>room in north chittur</p>
+       <p>R.4039 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+ <div class="card">
+        <img src="https://media.istockphoto.com/id/1053944358/photo/cozy-bedroom-interior.jpg?s=612x612&w=0&k=20&c=Cg7PCmNMVBu2OQvLCZkJythaWUpqZjGrDO0n0BVXhIg=" alt="">
+       <p>flat in chittur</p>
+       <p>R.2990 for 2 nights</p>
+       <button class="g-fav">Guest favourite</button>
+       <i class="bi bi-heart abs"></i>
+ </div>
+    </div>  
+    <div>
+    <div class="section6">
+          <h1>Inspiration For Getaways </h1>
+           <h5>Unique stays</h5>
+        <div class="final">
+
+            <div>
+            <h5>Unique stays</h5>
+            <p>Cabins </p>
+             <h5>United States<h5>
+              <p>United Kingdom</p>
+               <h5>Farm Cottages </h5>
+               <p>United Kingdom</p>
+               </div>
+       
+        <div>
+            <h5>Treehouses </h5>
+             <p>United States</p>
+              <h5>Cestle rentals</h5>
+              <p>United States</p>
+              <h5>Cabin Rentals</h5>
+              <p>Austreila</p>
+        </div>
+        <div>
+            <h5>tiny Houses</h5>
+            <p>United States</p>
+             <h5>House boats</h5>
+              <p>United States</p>
+               <h5>luxury cabins</h5>
+               <p>Unites Kingdom</p>
+               
+        </div>
+        <div>
+            <h5>Beach Houses</h5>
+            <p>unites states</p>
+            <h5>holiday houses</h5>
+            <p>united kingdom</p>
+            <h5>luxury cabins</h5>
+            <p>united states</p>
+        </div>
+        <div>
+            <h5>lake houses</h5>
+            <p>united states</p>
+            <h5>privateiseland houses</h5>
+            <p>united states</p>
+            <h5>holiday houses</h5>
+            <p>united kingdom</p>
+             </div>
+             <div>
+            <h5>yurt rentals</h5>
+            <p>united states</p>
+            <h5>form houses</h5>
+            <p>united states</p>
+            <h5>show more</h5>
+            
+             </div>
+        </div>
+        <div class="details">
+            <div>
+                  <h5>Support</h5>
+                  <p>Help Centre </p>
+                  <p> AirCover</p>
+                  <p> Anti-discrimination</p>
+                  <p>Disability support </p>
+                  <p> Cancellation options</p>
+                  <p>Report neighbourhood concern </p>
+            </div>
+            <div>
+                  <h5>Hosting</h5>
+                  <p>Airbnb your home</p>
+                  <p>Airbnb your experience</p>
+                  <p>Airbnb your service</p>
+                  <p>AirCover for Hosts</p>
+                  <p>Hosting resources</p>
+                  <p>Community forum</p>
+                  <p>Hosting responsibly</p>
+                  <p>Join a free Hosting class</p>
+                  <p>Find a co-host</p>
+            </div>
+            <div>
+                  <h5>Airbnb</h5>
+                  <p>2025 Summer Release</p>
+                  <p>Careers</p>
+                  <p>Investors</p>
+                  <p>Airbnb.org emergency stays</p>
+              
+            </div>
+        </div>
+    </div>
+    <div class="end">
+      <div class="end-1">
+        <p>© 2025 Airbnb, Inc.</p>
+        <p>Privacy</p>
+        <p>Terms</p>
+        <p>Sitemap</p>
+        <p>Comapny details</p>
+</div>
+<div class="end-2">
+        <i class="bi bi-globe"></i>
+        <p>English (IN)</p>
+       <p> ₹INR  </p>
+  <i class="bi bi-facebook"></i>
+  <i class="bi bi-twitter-x"></i>
+  <i class="bi bi-instagram"></i>
+  </div>
+    </div>
+    </div>
+</body>
+</html>
